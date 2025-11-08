@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="CBack">
+      <UniqueIdentifier>{bda69d45-9374-4fd9-951e-2d779ca7df39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameApp">
+      <UniqueIdentifier>{f4852ef4-4c37-471f-8565-c9bee58ba2a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CGameFrame">
+      <UniqueIdentifier>{11198639-d60a-4838-8018-00c845e64802}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="config">
+      <UniqueIdentifier>{3151de31-e136-44f0-b1d5-b5516ef93d04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Zombie">
+      <UniqueIdentifier>{cb2c9a2d-45f7-4db2-9ba2-e826c65a388a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sun">
+      <UniqueIdentifier>{73e37eea-7e9c-4277-9fe6-32426fe9c96f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObject">
+      <UniqueIdentifier>{b444904f-f797-4970-b4a9-98be4b1957d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pea">
+      <UniqueIdentifier>{2c8d20c1-c7c7-4fac-81d7-73ae5f0391d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plant">
+      <UniqueIdentifier>{197e0c51-e3be-4170-90c6-b40a0e376c9e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\CBack\CBack.cpp">
+      <Filter>CBack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GameApp\GameApp.cpp">
+      <Filter>GameApp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CGameFrame\CGameFrame.cpp">
+      <Filter>CGameFrame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\GameObject\GameObject.cpp">
+      <Filter>GameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Plant\PeaShooter.cpp">
+      <Filter>Plant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Plant\Plant.cpp">
+      <Filter>Plant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Plant\PlantVec.cpp">
+      <Filter>Plant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Plant\SunFlower.cpp">
+      <Filter>Plant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Plant\Wallnut.cpp">
+      <Filter>Plant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Pea\Pea.cpp">
+      <Filter>Pea</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Pea\PeaVec.cpp">
+      <Filter>Pea</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Sun\Sun.cpp">
+      <Filter>Sun</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Sun\SunVec.cpp">
+      <Filter>Sun</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Zombie\ConeheadZombie.cpp">
+      <Filter>Zombie</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Zombie\NornalZombie.cpp">
+      <Filter>Zombie</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Zombie\Zombie.cpp">
+      <Filter>Zombie</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Zombie\ZombieVec.cpp">
+      <Filter>Zombie</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\CBack\CBack.h">
+      <Filter>CBack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GameApp\GameApp.h">
+      <Filter>GameApp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CGameFrame\CGameFrame.h">
+      <Filter>CGameFrame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\config\config.h">
+      <Filter>config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\GameObject\GameObject.h">
+      <Filter>GameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Plant\PeaShooter.h">
+      <Filter>Plant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Plant\Plant.h">
+      <Filter>Plant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Plant\PlantVec.h">
+      <Filter>Plant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Plant\SunFlower.h">
+      <Filter>Plant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Plant\Wallnut.h">
+      <Filter>Plant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Pea\Pea.h">
+      <Filter>Pea</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Pea\PeaVec.h">
+      <Filter>Pea</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Sun\Sun.h">
+      <Filter>Sun</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Sun\SunVec.h">
+      <Filter>Sun</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Zombie\ConeheadZombie.h">
+      <Filter>Zombie</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Zombie\NornalZombie.h">
+      <Filter>Zombie</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Zombie\Zombie.h">
+      <Filter>Zombie</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Zombie\ZombieVec.h">
+      <Filter>Zombie</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
